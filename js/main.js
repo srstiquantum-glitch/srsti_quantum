@@ -67,8 +67,9 @@
      Scroll-reveal animation
   --------------------------------------------------------------- */
   var revealEls = document.querySelectorAll('.reveal');
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (revealEls.length) {
-    if ('IntersectionObserver' in window) {
+    if (!reduceMotion && 'IntersectionObserver' in window) {
       var revealObserver = new IntersectionObserver(function (entries, obs) {
         entries.forEach(function (entry) {
           if (entry.isIntersecting) {
@@ -76,7 +77,7 @@
             obs.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+      }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
 
       revealEls.forEach(function (el) { revealObserver.observe(el); });
     } else {
