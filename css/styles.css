@@ -639,6 +639,8 @@ section { padding: 88px 0; }
 .news-img.news-img-tall { aspect-ratio: 4 / 3; object-position: center 20%; }
 .news-img.news-img-fit { object-position: center; background: var(--white); }
 .news-text { margin-top: 10px; font-size: 0.9rem; line-height: 1.6; color: var(--muted); }
+.news-text a { color: var(--blue-deep); font-weight: 600; }
+.news-text a:hover { text-decoration: underline; }
 .news-more { margin-top: 44px; }
 
 /* News page: featured launch card (photo left, text right) */
@@ -656,7 +658,7 @@ section { padding: 88px 0; }
 /* Keeps the card clear of the fixed header when opened via /news#10-qubit-processor */
 .news-feature, .coverage-section { scroll-margin-top: calc(var(--header-h) + 64px); }
 .news-feature-img img {
-  width: 100%; height: 100%; min-height: 280px;
+  width: 100%; height: 100%; min-height: 320px;
   object-fit: cover; object-position: 45% center;
 }
 .news-feature-body { padding: 40px 44px; align-self: center; }
@@ -681,18 +683,7 @@ section { padding: 88px 0; }
 }
 .news-feature h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); text-wrap: balance; }
 .news-feature .news-text { margin-top: 14px; font-size: 0.98rem; }
-.news-feature .news-points { margin-top: 18px; }
-.news-feature-points { gap: 8px; }
-.news-feature-points li {
-  padding: 10px 14px 10px 28px;
-  border-radius: 10px;
-  background: var(--light);
-  border: 1px solid var(--light-border);
-  color: var(--navy);
-  font-weight: 600;
-  font-size: 0.88rem;
-}
-.news-feature-points li::before { left: 12px; top: 1.05em; }
+.news-feature .news-points { margin-top: 16px; }
 
 /* News page: card lists. Photo cards sit two to a row and text cards three
    to a row, so cards in a row have similar content and no empty gaps. */
@@ -1329,15 +1320,6 @@ section { padding: 88px 0; }
 .info-icon svg { width: 21px; height: 21px; stroke: var(--yellow); fill: none; }
 .info-item h4 { font-size: 1rem; }
 .info-item p { margin-top: 4px; color: var(--muted); font-size: 0.92rem; }
-.info-map {
-  margin-top: 6px;
-  aspect-ratio: 16 / 10;
-  border-radius: var(--radius);
-  overflow: hidden;
-  box-shadow: var(--shadow-sm);
-}
-.info-map iframe { width: 100%; height: 100%; border: 0; display: block; }
-
 /* ==========================================================================
    LEGAL pages (Privacy, Terms, Security)
    ========================================================================== */
